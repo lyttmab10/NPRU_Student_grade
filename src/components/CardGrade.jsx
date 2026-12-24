@@ -1,6 +1,6 @@
 import Triangle from 'lucide-react'
 
-const CardGrade = () => {
+const CardGrade = (course) => {
   return (
     <div className='flex flex-row'>
         <div>SE101 / 3หน่วยกิต</div>
