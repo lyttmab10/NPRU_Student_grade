@@ -1,12 +1,11 @@
-
+import TermSelect from "./TermSelect"
 import GradeSummary from "./GradeSummary"
-import Termselect from "./Termselect"
 
 const GradeHeader = () => {
   return (
     <div>
-      <Termselect/>
-      <GradeSummary/>
+        <TermSelect/>
+        <GradeSummary/>
     </div>
   )
 }

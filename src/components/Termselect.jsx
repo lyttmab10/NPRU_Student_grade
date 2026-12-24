@@ -1,9 +1,7 @@
-const Termselect = () => {
+const TermSelect = () => {
   return (
-    <div>
-      Termselect
-    </div>
+    <div>TermSelect</div>
   )
 }
 
-export default Termselect
+export default TermSelect

@@ -1,8 +1,6 @@
-function GradeSummary() {
+const GradeSummary = () => {
   return (
-    <div>
-      
-    </div>
+    <div>GradeSummary</div>
   )
 }
 

@@ -1,10 +1,7 @@
 
-
 const ScoreRow = () => {
   return (
-    <div>
-      
-    </div>
+    <div>ScoreRow</div>
   )
 }
 

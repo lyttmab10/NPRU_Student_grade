@@ -1,10 +1,10 @@
-import ScoreBreakdown from "./ScoreBreakdown"
-
+import ScoreBreakedown from "./ScoreBreakedown"
 
 const CourseCard = () => {
   return (
     <div>
-      <ScoreBreakdown/>
+        Card info   
+        <ScoreBreakedown/>
     </div>
   )
 }
